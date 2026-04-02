@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sivia 💗 Sujan</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body data-page="home" class="site">
+  <div class="layout">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="sideBrand">
+        <div class="sideTitle">Sivia 💗 Sujan</div>
+        <div class="sideSub">Since May 10</div>
+      </div>
+
+      <nav class="sideNav">
+        <a class="sideLink active" href="home.html">Home</a>
+        <a class="sideLink" href="gallery.html">Pictures</a>
+        <a class="sideLink" href="notes.html">Notes Wall</a>
+
+        <a class="sideLink" href="playlist.html">Playlist</a>
+        <a class="sideLink" href="open-when.html">Open When…</a>
+        <a class="sideLink" href="glossary.html">Glossary</a>
+        <a class="sideLink subtle" href="index.html">Intro</a>
+      </nav>
+
+      <div class="sideFooter">
+        <button class="btn" id="surpriseBtn" type="button">Tap for a surprise 💖</button>
+        <div class="small" id="surpriseText" aria-live="polite"></div>
+      </div>
+    </aside>
+
+    <!-- Main -->
+    <main class="main">
+      <section class="card heroLight">
+        <h1 class="heroH1">For my love, Sujan 💗</h1>
+        <p id="heroMessage" class="heroP"></p>
+        <p id="accentNote" class="small"></p>
+      </section>
+
+      <section class="card">
+        <div class="calTop">
+          <div>
+            <h2 class="calTitle2">Our Anniversary</h2>
+            <p class="small">May 10, 2025 💞</p>
+          </div>
+
+          <!-- Elegant pulsing star -->
+          <div class="elegantStar" aria-hidden="true">
+            <div class="glowLayer"></div>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path
+                d="M12 2l2.4 6.6A1 1 0 0 0 15.4 9.6L22 12l-6.6 2.4a1 1 0 0 0-.8.8L12 22l-2.4-6.6a1 1 0 0 0-.8-.8L2 12l6.6-2.4a1 1 0 0 0 .8-.8L12 2Z">
+              </path>
+            </svg>
+          </div>
+        </div>
+
+        <!-- Calendar (May 2025) -->
+        <div class="calendarWrap" aria-label="Calendar May 2025">
+          <div class="monthRow">
+            <div class="monthLabel">May 2025</div>
+            <div class="monthBadge">❤️ Day we got together</div>
+          </div>
+
+          <div class="calGrid2">
+            <div class="dow">Sun</div>
+            <div class="dow">Mon</div>
+            <div class="dow">Tue</div>
+            <div class="dow">Wed</div>
+            <div class="dow">Thu</div>
+            <div class="dow">Fri</div>
+            <div class="dow">Sat</div>
+
+            <!-- May 2025 starts on Thu => 4 blanks -->
+            <div class="day blank"></div>
+            <div class="day blank"></div>
+            <div class="day blank"></div>
+            <div class="day blank"></div>
+
+            <div class="day">1</div>
+            <div class="day">2</div>
+            <div class="day">3</div>
+            <div class="day">4</div>
+            <div class="day">5</div>
+            <div class="day">6</div>
+            <div class="day">7</div>
+            <div class="day">8</div>
+            <div class="day">9</div>
+
+            <!-- 10 highlighted -->
+            <div class="day special" title="May 10 💗">
+              <span class="num">10</span>
+              <span class="mark">💗</span>
+            </div>
+
+            <div class="day">11</div>
+            <div class="day">12</div>
+            <div class="day">13</div>
+            <div class="day">14</div>
+            <div class="day">15</div>
+            <div class="day">16</div>
+            <div class="day">17</div>
+            <div class="day">18</div>
+            <div class="day">19</div>
+            <div class="day">20</div>
+            <div class="day">21</div>
+            <div class="day">22</div>
+            <div class="day">23</div>
+            <div class="day">24</div>
+            <div class="day">25</div>
+            <div class="day">26</div>
+            <div class="day">27</div>
+            <div class="day">28</div>
+            <div class="day">29</div>
+            <div class="day">30</div>
+            <div class="day">31</div>
+          </div>
+
+          <p class="small calNote2">May 10 💗 — the day I became the happiest girlfriend ever.</p>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+
+</html>

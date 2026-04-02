@@ -1,0 +1,126 @@
+// data.js
+const SITE = {
+  coupleName: "Sivia ❤️  (His Name)",
+  heroTitle: "Your little corner of the internet 🪩 ",
+  heroMessage:
+    "I made this for you because you deserve a reminder of how loved you are — on your best days and your hard days.",
+  accentNote:
+    "P.S. If you’re reading this, I’m probably smiling right now thinking about you.",
+
+  // Update photo filenames to match your /photos folder
+  photos: [
+    { src: "photos/IMG_8984.jpg", alt: "Us smiling", caption: "" },
+    { src: "photos/Screenshot 2026-03-16 at 10.00.53 PM.jpg", alt: "A dear memory", caption: "" },
+    { src: "photos/Screenshot 2026-03-16 at 10.01.25 PM.jpg", alt: "A dear memory", caption: "" },
+    { src: "photos/Screenshot 2026-03-16 at 10.01.53 PM.jpg", alt: "A dear memory", caption: "" },
+    { src: "photos/Screenshot 2026-03-16 at 10.02.44 PM.jpg", alt: "A dear memory", caption: "" },
+    { src: "photos/Screenshot 2026-03-16 at 10.03.33 PM.jpg", alt: "A dear memory", caption: "" },
+    { src: "photos/Screenshot 2026-03-16 at 10.03.55 PM.jpg", alt: "A dear memory", caption: "" },
+    { src: "photos/Screenshot 2026-03-16 at 10.04.36 PM.jpg", alt: "A dear memory", caption: "" },
+    { src: "photos/Screenshot 2026-03-16 at 10.05.08 PM.jpg", alt: "A dear memory", caption: "" },
+    { src: "photos/Screenshot 2026-03-16 at 10.05.32 PM.jpg", alt: "A dear memory", caption: "" },
+    { src: "photos/Screenshot 2026-03-16 at 10.07.18 PM.jpg", alt: "A dear memory", caption: "" },
+    { src: "photos/Screenshot 2026-03-16 at 10.07.47 PM.jpg", alt: "A dear memory", caption: "" },
+    { src: "photos/Screenshot 2026-03-16 at 10.08.06 PM.jpg", alt: "A dear memory", caption: "" },
+    { src: "photos/Screenshot 2026-03-16 at 10.09.01 PM.jpg", alt: "A dear memory", caption: "" },
+    { src: "photos/Screenshot 2026-03-16 at 10.10.33 PM.jpg", alt: "A dear memory", caption: "" },
+    { src: "photos/Screenshot 2026-03-16 at 10.10.50 PM.jpg", alt: "A dear memory", caption: "" },
+    { src: "photos/Screenshot 2026-03-16 at 10.11.08 PM.jpg", alt: "A dear memory", caption: "" },
+    { src: "photos/Screenshot 2026-03-16 at 10.11.30 PM.jpg", alt: "A dear memory", caption: "" },
+    { src: "photos/Screenshot 2026-03-16 at 10.12.00 PM.jpg", alt: "A dear memory", caption: "" },
+    { src: "photos/Screenshot 2026-03-16 at 10.12.16 PM.jpg", alt: "A dear memory", caption: "" },
+    { src: "photos/Screenshot 2026-03-16 at 10.12.46 PM.jpg", alt: "A dear memory", caption: "" },
+    { src: "photos/Screenshot 2026-03-16 at 10.13.09 PM.jpg", alt: "A dear memory", caption: "" },
+    { src: "photos/Screenshot 2026-03-16 at 10.13.24 PM.jpg", alt: "A dear memory", caption: "" },
+    { src: "photos/Screenshot 2026-03-16 at 10.20.27 PM.jpg", alt: "A dear memory", caption: "" },
+    { src: "photos/Screenshot 2026-03-16 at 10.20.48 PM.jpg", alt: "A dear memory", caption: "" },
+    { src: "photos/Screenshot 2026-03-16 at 10.21.13 PM.jpg", alt: "A dear memory", caption: "" },
+    { src: "photos/Screenshot 2026-03-16 at 10.21.28 PM.jpg", alt: "A dear memory", caption: "" },
+    { src: "photos/Screenshot 2026-03-16 at 10.28.37 PM.jpg", alt: "A dear memory", caption: "" },
+    { src: "photos/Screenshot 2026-03-16 at 10.29.02 PM.jpg", alt: "A dear memory", caption: "" },
+    { src: "photos/Screenshot 2026-03-16 at 10.29.27 PM.jpg", alt: "A dear memory", caption: "" },
+    { src: "photos/Screenshot 2026-03-16 at 10.29.48 PM.jpg", alt: "A dear memory", caption: "" },
+    { src: "photos/Screenshot 2026-03-16 at 10.30.07 PM.jpg", alt: "A dear memory", caption: "" },
+    { src: "photos/Screenshot 2026-03-16 at 10.30.29 PM.jpg", alt: "A dear memory", caption: "" },
+    { src: "photos/Screenshot 2026-03-16 at 10.30.44 PM.jpg", alt: "A dear memory", caption: "" },
+    { src: "photos/Screenshot 2026-03-16 at 10.31.07 PM.jpg", alt: "A dear memory", caption: "" },
+    { src: "photos/Screenshot 2026-03-16 at 10.31.29 PM.jpg", alt: "A dear memory", caption: "" },
+    { src: "photos/Screenshot 2026-03-16 at 10.32.09 PM.jpg", alt: "A dear memory", caption: "" },
+    { src: "photos/Screenshot 2026-03-16 at 10.32.25 PM.jpg", alt: "A dear memory", caption: "" },
+    { src: "photos/Screenshot 2026-03-16 at 10.34.00 PM.jpg", alt: "A dear memory", caption: "" },
+    { src: "photos/Screenshot 2026-03-16 at 10.34.26 PM.jpg", alt: "A dear memory", caption: "" },
+    { src: "photos/Screenshot 2026-03-16 at 10.35.05 PM.jpg", alt: "A dear memory", caption: "" },
+    { src: "photos/Screenshot 2026-03-16 at 10.35.24 PM.jpg", alt: "A dear memory", caption: "" },
+    { src: "photos/Screenshot 2026-03-16 at 10.35.49 PM.jpg", alt: "A dear memory", caption: "" },
+    { src: "photos/Screenshot 2026-03-16 at 10.36.38 PM.jpg", alt: "A dear memory", caption: "" },
+    { src: "photos/Screenshot 2026-03-16 at 10.37.32 PM.jpg", alt: "A dear memory", caption: "" },
+    { src: "photos/Screenshot 2026-03-16 at 10.37.46 PM.jpg", alt: "A dear memory", caption: "" },
+    { src: "photos/Screenshot 2026-03-16 at 10.38.07 PM.jpg", alt: "A dear memory", caption: "" },
+    { src: "photos/Screenshot 2026-03-16 at 10.42.49 PM.jpg", alt: "A dear memory", caption: "" },
+    { src: "photos/Screenshot 2026-03-16 at 10.46.14 PM.jpg", alt: "A dear memory", caption: "" },
+    { src: "photos/Screenshot 2026-03-16 at 10.48.27 PM.jpg", alt: "A dear memory", caption: "" },
+    { src: "photos/Screenshot 2026-03-16 at 10.48.56 PM.jpg", alt: "A dear memory", caption: "" },
+    { src: "photos/Screenshot 2026-03-16 at 10.49.47 PM.jpg", alt: "A dear memory", caption: "" },
+    { src: "photos/Screenshot 2026-03-16 at 10.56.16 PM.jpg", alt: "A dear memory", caption: "" },
+    { src: "photos/Screenshot 2026-03-16 at 10.57.41 PM.jpg", alt: "A dear memory", caption: "" },
+    { src: "photos/Screenshot 2026-03-16 at 10.57.59 PM.jpg", alt: "A dear memory", caption: "" },
+    { src: "photos/Screenshot 2026-03-16 at 10.58.11 PM.jpg", alt: "A dear memory", caption: "" },
+    { src: "photos/Screenshot 2026-03-16 at 10.58.51 PM.jpg", alt: "A dear memory", caption: "" },
+    { src: "photos/Screenshot 2026-03-16 at 10.59.11 PM.jpg", alt: "A dear memory", caption: "" },
+    { src: "photos/Screenshot 2026-03-16 at 10.59.32 PM.jpg", alt: "A dear memory", caption: "" },
+    { src: "photos/Screenshot 2026-03-16 at 9.57.04 PM.jpg", alt: "A dear memory", caption: "" },
+    { src: "photos/Screenshot 2026-03-16 at 9.57.37 PM.jpg", alt: "A dear memory", caption: "" },
+    { src: "photos/Screenshot 2026-03-16 at 9.58.30 PM.jpg", alt: "A dear memory", caption: "" },
+    { src: "photos/Screenshot 2026-03-16 at 9.59.04 PM.jpg", alt: "A dear memory", caption: "" },
+    { src: "photos/Screenshot 2026-03-16 at 9.59.59 PM.jpg", alt: "A dear memory", caption: "" },
+  ],
+
+  reasonsWall: [
+    "I love the way you cook for me — it's not just the food, it's the care and love you put into making sure I'm happy.",
+    "I cherish all our cuddles. Finding warmth and comfort in your arms is my favorite place in the entire world.",
+    "It amazes me how you always know when I'm upset, even before I say a word. Your comfort means everything to me.",
+    "I love the way your eyes light up when you talk about something you're passionate about.",
+    "Thank you for being my biggest cheerleader and always believing in me, especially when I doubt myself.",
+    "You make the most ordinary moments feel incredibly special just by being there.",
+    "I love the way you make me laugh until my stomach hurts.",
+    "Thank you for the little things you do every day that show you're always thinking of me.",
+    "You are, without a doubt, my favorite part of every single day.",
+    "I love how patiently you listen when I just need someone to talk to.",
+    "You have the most beautiful soul, and I feel so incredibly lucky to be the one who gets to hold your heart.",
+    "Thank you for being my safe place, my home, and my greatest adventure.",
+  ],
+
+  timeline: [
+    { date: "May 2024", title: "We met", desc: "And my life got a little brighter." },
+    { date: "June 2024", title: "First date", desc: "I knew I liked you a lot." },
+    { date: "August 2024", title: "A favorite memory", desc: "That day I kept replaying in my head." },
+    { date: "Future", title: "What’s next", desc: "More dates, more growth, more love." },
+  ],
+
+  playlist: [
+    { song: "Afreen Afreen", artist: "Rahat Fateh Ali Khan & Momina Mustehsan (Coke Studio)", note: "our song ❤️", link: "https://www.youtube.com/watch?v=kw4tT7SCmaY", audio: "audio/afreen.mp3" },
+    { song: "Jo Tum Mere Ho", artist: "Anuv Jain", note: "You used to sing this all the time, and it always reminds me of you.", link: "https://www.youtube.com/watch?v=ilNt2bikxDI", audio: "audio/jotummereho.mp3" },
+    { song: "Kanmani Anbodu Kadhalan", artist: "Ilayaraja & Kamal Haasan", note: "The first song we sang together on the way back from Walmart.", link: "https://www.youtube.com/watch?v=i1XWFepLJso", audio: "audio/kanmani.mp3" },
+    { song: "Om Namo Bhagavate Vasudevaya", artist: "Mahavtar Narsimha", note: "I remember how we watched this together and how much this song spoke to you 💗", link: "https://www.youtube.com/watch?v=2yhvCgpNJiA", audio: "audio/om_namo.mp3" },
+    { song: "Tum Prem Ho (Reprise)", artist: "Mohit Lalwani & Bharat Kamal (RadhaKrishn)", note: "I always remember listening to this because you would play it while you showered.", link: "https://www.youtube.com/watch?v=Feoea8FQTI0", audio: "audio/tum_prem_ho.mp3" },
+    // If you don’t want links, just leave link: ""
+  ],
+
+  openWhen: [
+    { title: "Open when you feel lonely", body: "Even when we're apart, I'm always with you in spirit. Just remember how much I love you and know my arms are wrapped around you." },
+    { title: "Open when you feel like you aren't productive", body: "It's completely okay to have slow days or off days! Rest is just as important as work. Be gentle with yourself and take a breather." },
+    { title: "Open when you feel happy", body: "I love knowing you're happy! Your joy is my joy. Let's celebrate this together, my love!" },
+    { title: "Open when you are proud of yourself", body: "I am SO incredibly proud of you! You worked hard and you deserve every single bit of this success. Keep shining!" },
+    { title: "Open when you aren't proud of yourself", body: "Hey, we all stumble sometimes and things don't always go our way. One moment doesn't define you! I know exactly how amazing and capable you are, and I believe in you. Tomorrow is a new day." },
+    { title: "Open when you need a reminder of how much I love you", body: "You are my favorite person, my absolute best friend, and the best thing that ever happened to me. I love you more than words can say!" }
+  ],
+
+  glossary: [
+    { term: "Pet names I call him", meaning: "Sarojini, muthe" },
+    { term: "Pet names he calls me", meaning: "bangaru, potti, sivi" }
+  ],
+
+  surpriseMessages: [
+    "Bendakai dondakai nuv na gundekai"
+  ],
+};
